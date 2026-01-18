@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mundo da Nevelly | Site Oficial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site oficial da página Mundo da Nevelly. Conteúdos, novidades, brincadeiras e animações." />  <!-- ESTILO -->  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+
+    body {
+      background: linear-gradient(135deg, #7b2cff, #ff4fd8);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* TELA DE ABERTURA */
+    .splash {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, #7b2cff, #ff4fd8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      animation: fadeOut 1s ease forwards;
+      animation-delay: 3s;
+    }
+
+    .logo {
+      font-size: 48px;
+      font-weight: bold;
+      animation: zoomIn 1.5s ease;
+    }
+
+    .heart {
+      font-size: 60px;
+      margin-bottom: 10px;
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes zoomIn { from { transform: scale(0); } to { transform: scale(1); } }
+    @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.2)} }
+    @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.3);
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+
+    header h1 { font-size: 20px; }
+
+    .menu-btn {
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* MENU */
+    nav {
+      position: fixed;
+      top: 0;
+      right: -260px;
+      width: 260px;
+      height: 100%;
+      background: #1f0033;
+      padding: 20px;
+      transition: right 0.3s ease;
+      z-index: 20;
+    }
+
+    nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      margin: 15px 0;
+      font-size: 18px;
+    }
+
+    nav.active { right: 0; }
+
+    /* CONTEÚDO */
+    main { padding: 90px 16px 40px; }
+
+    section {
+      background: rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      animation: slideUp 0.8s ease;
+    }
+
+    @keyframes slideUp { from { opacity:0; transform:translateY(40px);} to {opacity:1; transform:translateY(0);} }
+
+    section h2 { margin-bottom: 10px; }
+
+    /* BOTÕES */
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #7b2cff;
+      padding: 10px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* CHAT */
+    .chat-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #fff;
+      color: #ff4fd8;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+  </style></head>
+<body>  <!-- ABERTURA -->  <div class="splash">
+    <div class="heart">💜💖</div>
+    <div class="logo">Mundo da Nevelly</div>
+  </div>  <!-- HEADER -->  <header>
+    <h1>Mundo da Nevelly</h1>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  </header>  <!-- MENU -->  <nav id="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#novidades">Novidades</a>
+    <a href="#brincadeiras">Brincadeiras</a>
+    <a href="#redes">Redes Sociais</a>
+  </nav>  <!-- CONTEÚDO -->  <main>
+    <section id="sobre">
+      <h2>🌟 Sobre</h2>
+      <p>Bem-vindos ao site oficial da página <strong>Mundo da Nevelly</strong>. Aqui você encontra conteúdos exclusivos, diversão, criatividade e muito amor 💜.</p>
+    </section><section id="novidades">
+  <h2>✨ Novidades</h2>
+  <p>Novos conteúdos, projetos especiais, novidades e surpresas para os fãs.</p>
+  <a class="btn" href="#">Ver novidades</a>
+</section>
+
+<section id="brincadeiras">
+  <h2>🎮 Brincadeiras</h2>
+  <p><strong>O que é, o que é?</strong><br>Quanto mais cresce, menos você vê?</p>
+  <p>👉 Responde aí!</p>
+</section>
+
+<section id="redes">
+  <h2>📱 Redes Sociais</h2>
+  <p>Instagram oficial:</p>
+  <a class="btn" href="https://instagram.com/nevellyoficial" target="_blank">@nevellyoficial</a>
+</section>
+
+  </main>  <!-- CHAT -->  <div class="chat-btn">💬</div>  <footer>
+    <p>© 2026 Mundo da Nevelly | Todos os direitos reservados</p>
+  </footer>  <!-- SCRIPT -->  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+  </script></body>
+  </html>
